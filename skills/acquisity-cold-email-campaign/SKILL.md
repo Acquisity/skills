@@ -7,7 +7,7 @@ description: "Plan, build, check and launch a B2B cold email campaign with Acqui
 
 ## Connect
 
-Use the Acquisity MCP server at https://api.acquisity.ai/mcp (Streamable HTTP). The person signs in with OAuth and picks one workspace and Read-only or Full access. In Claude Code: `claude mcp add --transport http acquisity https://api.acquisity.ai/mcp`.
+Use the Acquisity MCP server at https://api.acquisity.ai/mcp (Streamable HTTP). The person signs in with OAuth and picks one workspace, or every workspace where they're an owner, admin or member, and Read-only or Full access. In Claude Code: `claude mcp add --transport http acquisity https://api.acquisity.ai/mcp`.
 
 Start every session with `list_workspaces` and pass its `id` as `workspaceId` to every other tool.
 
