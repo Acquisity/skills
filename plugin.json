@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "acquisity",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Run B2B cold email campaigns, lead search, results and CRM in Acquisity from your AI agent.",
   "author": {
     "name": "Acquisity",
